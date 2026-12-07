@@ -1,0 +1,51 @@
+IMÁGENES PARA LAS 9 PÁGINAS DE SERVICIOS
+
+Agregá estos archivos en Nippon/assets/img/
+
+Cada servicio tiene 3 espacios: -portada, -01 y -02. Formato recomendado: JPG.
+
+Mantenimiento preventivo y correctivo
+  mantenimiento-preventivo-correctivo-portada.jpg
+  mantenimiento-preventivo-correctivo-01.jpg
+  mantenimiento-preventivo-correctivo-02.jpg
+
+Mecánica general
+  mecanica-general-portada.jpg
+  mecanica-general-01.jpg
+  mecanica-general-02.jpg
+
+Diagnóstico automotriz
+  diagnostico-automotriz-portada.jpg
+  diagnostico-automotriz-01.jpg
+  diagnostico-automotriz-02.jpg
+
+Servicio de frenos
+  servicio-frenos-portada.jpg
+  servicio-frenos-01.jpg
+  servicio-frenos-02.jpg
+
+Suspensión y dirección
+  suspension-direccion-portada.jpg
+  suspension-direccion-01.jpg
+  suspension-direccion-02.jpg
+
+Sistema eléctrico y electrónico
+  sistema-electrico-electronico-portada.jpg
+  sistema-electrico-electronico-01.jpg
+  sistema-electrico-electronico-02.jpg
+
+Escaneo computarizado
+  escaneo-computarizado-portada.jpg
+  escaneo-computarizado-01.jpg
+  escaneo-computarizado-02.jpg
+
+Carrocería y pintura
+  carroceria-pintura-portada.jpg
+  carroceria-pintura-01.jpg
+  carroceria-pintura-02.jpg
+
+Servicio de grúas
+  servicio-gruas-portada.jpg
+  servicio-gruas-01.jpg
+  servicio-gruas-02.jpg
+
