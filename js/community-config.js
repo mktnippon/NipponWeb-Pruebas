@@ -1,2 +1,1 @@
-// Configuración pública. Reemplazar con el ID de cliente OAuth de Google una vez creado.
-window.NIPPON_COMMUNITY_CONFIG = { googleClientId: 'REEMPLAZAR_CLIENT_ID.apps.googleusercontent.com' };
+// El Client ID público se obtiene desde /api/config (variable GOOGLE_CLIENT_ID de Cloudflare).\nwindow.NIPPON_COMMUNITY_CONFIG = {};\n

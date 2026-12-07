@@ -646,3 +646,13 @@ body{overflow-x:clip}
 .history-editorial{background:#fff;border-top:1px solid #e3e1dd}
 .history-editorial .about-note p{max-width:720px}
 .history-editorial .about-note p:last-child{font-weight:600;color:#222}
+
+
+/* Header: accesos discretos a SUBIE PLANET y NITECSO */
+.header-partners{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.header-partners a{display:flex;align-items:center;justify-content:center;width:43px;height:38px;opacity:.82;transition:opacity .2s ease,transform .2s ease}
+.header-partners a:hover{opacity:1;transform:translateY(-1px)}
+.header-partners img{display:block;max-width:100%;max-height:29px;width:auto;height:auto;object-fit:contain}
+@media(max-width:1000px){.header-main{gap:16px}.nav{gap:14px}.brand{width:175px}.header-partners{gap:7px}.header-partners a{width:36px}}
+@media(max-width:720px){.header-main{gap:12px}.header-partners{margin-left:auto;gap:8px}.header-partners a{width:34px;height:32px}.header-partners img{max-height:25px}.menu-btn{flex:0 0 auto}}
+@media(max-width:420px){.brand{width:145px}.header-partners{gap:5px}.header-partners a{width:29px}.header-partners img{max-height:22px}}
