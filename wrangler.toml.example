@@ -1,0 +1,12 @@
+name = "nippon-community-api"
+compatibility_date = "2026-12-07"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nippon-community"
+database_id = "REEMPLAZAR_CON_DATABASE_ID"
+
+[vars]
+GOOGLE_CLIENT_ID = "REEMPLAZAR_CLIENT_ID.apps.googleusercontent.com"
+# SESSION_SECRET debe configurarse como secret, no aquí.
