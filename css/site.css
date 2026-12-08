@@ -666,3 +666,18 @@ body{overflow-x:clip}
 @media(max-width:1000px){.header-main{gap:18px}.header-partners{gap:10px;margin-left:12px}.header-partners a{width:72px;height:46px}}
 @media(max-width:720px){.header-main{gap:10px}.header-partners{gap:7px;margin-left:9px;margin-right:auto}.header-partners a{width:54px;height:38px}.header-partners img{max-height:36px}}
 @media(max-width:390px){.brand{width:140px}.header-partners{margin-left:7px;gap:4px}.header-partners a{width:46px;height:34px}}
+
+
+/* Ajuste fino: logos de divisiones más cerca de NIPPON */
+@media (min-width: 721px){
+  .header-main{justify-content:flex-start;gap:10px}
+  .header-partners{margin-left:0;margin-right:auto;gap:7px}
+}
+@media (max-width:720px){
+  .header-main{justify-content:flex-start;gap:7px}
+  .header-partners{margin-left:0;margin-right:auto;gap:5px}
+}
+@media (max-width:420px){
+  .header-main{gap:5px}
+  .header-partners{margin-left:0;gap:3px}
+}
