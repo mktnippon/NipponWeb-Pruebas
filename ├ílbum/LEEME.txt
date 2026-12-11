@@ -1,0 +1,9 @@
+GALERÍA MULTIMEDIA NIPPON
+
+Colocá aquí las fotografías en formato WEBP con nombres consecutivos:
+1.webp
+2.webp
+3.webp
+...
+
+La página detecta y muestra automáticamente las imágenes numeradas desde 1.webp. No dejés números intermedios sin archivo. Recomendación: usar fotografías horizontales y optimizadas para web.

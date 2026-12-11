@@ -666,3 +666,101 @@ body{overflow-x:clip}
 @media(max-width:1000px){.header-main{gap:18px}.header-partners{gap:10px;margin-left:12px}.header-partners a{width:72px;height:46px}}
 @media(max-width:720px){.header-main{gap:10px}.header-partners{gap:7px;margin-left:9px;margin-right:auto}.header-partners a{width:54px;height:38px}.header-partners img{max-height:36px}}
 @media(max-width:390px){.brand{width:140px}.header-partners{margin-left:7px;gap:4px}.header-partners a{width:46px;height:34px}}
+
+
+/* ===== Inicio: sección multimedia ===== */
+.home-multimedia{background:#f2f1ee;color:#111;padding:82px 0 88px;border-top:1px solid #dedcd7}
+.multimedia-heading{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:38px}
+.multimedia-heading h2{font:800 clamp(42px,5.5vw,70px)/.88 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.035em;text-transform:uppercase;margin:18px 0 0}
+.multimedia-heading h2 em{font-style:normal;color:var(--red)}
+.multimedia-heading>p{max-width:390px;color:#62605d;font-size:14px;line-height:1.75;margin:0 0 4px}
+.multimedia-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(360px,1fr);gap:18px;align-items:stretch}
+.multimedia-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px;gap:10px;min-width:0;align-content:start}
+.multimedia-photo{position:relative;overflow:hidden;margin:0;background:#d7d5d1;min-width:0;min-height:190px}
+.multimedia-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.multimedia-photo:hover img{transform:scale(1.035)}
+.multimedia-gallery-empty{grid-column:1/-1;min-height:390px;display:flex;align-items:center;justify-content:center;padding:30px;background:#e6e4df;color:#77736d;text-align:center;font-size:14px;letter-spacing:.03em}
+.multimedia-youtube{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(24px,3vw,38px);background:#090a0b;color:#fff;border-top:4px solid var(--red);min-width:0}
+.multimedia-youtube-label{display:flex;align-items:center;gap:10px;color:#f21d2a;font-size:10px;font-weight:800;letter-spacing:.16em}
+.youtube-mark{display:inline-flex;align-items:center;justify-content:center;width:27px;height:19px;border-radius:6px;background:#f21d2a;color:#fff;font-size:11px;padding-left:2px}
+.multimedia-youtube h3{font:800 clamp(30px,3vw,42px)/.95 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;margin:22px 0 18px;max-width:460px}
+.multimedia-video{width:100%;aspect-ratio:16/9;background:#000;margin-bottom:18px}
+.multimedia-video iframe{display:block;width:100%;height:100%;border:0}
+.multimedia-youtube p{color:#c4c4c4;font-size:14px;line-height:1.7;margin:0 0 20px;max-width:460px}
+.multimedia-youtube-button{display:inline-flex;align-items:center;gap:22px;max-width:100%;font-size:11px}
+.multimedia-youtube-note{margin-top:14px;color:#929292;font-size:11px;line-height:1.5}
+@media(max-width:900px){.multimedia-layout{grid-template-columns:1fr}.multimedia-gallery-empty{min-height:260px}.multimedia-youtube{padding:30px}}
+@media(max-width:640px){.home-multimedia{padding:62px 0 68px}.multimedia-heading{display:block;margin-bottom:27px}.multimedia-heading>p{margin-top:18px}.multimedia-gallery{grid-auto-rows:150px;gap:8px}.multimedia-gallery-empty{min-height:220px}.multimedia-youtube{padding:25px 20px}.multimedia-youtube h3{font-size:36px}.multimedia-youtube-button{font-size:10px}}
+
+/* ===== Multimedia: vista previa en inicio y álbumes por división ===== */
+.home-multimedia-preview{padding:82px 0 88px;background:#f2f1ee;color:#111;border-top:1px solid #dedcd7}
+.multimedia-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.multimedia-preview-card{position:relative;min-height:205px;padding:25px;background:#090a0b;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;border-top:4px solid var(--red);overflow:hidden;transition:transform .25s ease,background .25s ease}
+.multimedia-preview-card:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-75px;bottom:-105px;box-shadow:0 0 0 24px rgba(255,255,255,.025),0 0 0 48px rgba(255,255,255,.02)}
+.multimedia-preview-card:hover{transform:translateY(-5px);background:#171819}
+.multimedia-preview-card span{font-size:10px;letter-spacing:.16em;color:#aaa}
+.multimedia-preview-card strong{font:800 clamp(30px,3vw,44px)/.95 'Barlow Condensed',Impact,sans-serif;position:relative;z-index:1}
+.multimedia-preview-card b{position:absolute;right:24px;bottom:22px;color:var(--red);font-size:22px}
+.multimedia-preview-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px}
+.multimedia-preview-bottom p{margin:0;color:#666;font-size:14px}
+.multimedia-page{background:#f2f1ee;color:#111}
+.multimedia-page-hero{background:#090a0b;color:#fff;padding:82px 0 74px;border-bottom:4px solid var(--red)}
+.multimedia-page-hero-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.multimedia-page-hero h1{font:800 clamp(54px,7vw,92px)/.86 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;letter-spacing:-.035em;margin:20px 0 0}
+.multimedia-page-hero h1 em{font-style:normal;color:var(--red)}
+.multimedia-page-hero-inner>p{max-width:390px;color:#c7c7c7;font-size:14px;line-height:1.8;margin:0 0 5px}
+.multimedia-albums{padding-top:26px;padding-bottom:78px}
+.album-section{padding:52px 0 58px;border-bottom:1px solid #d8d5d0;scroll-margin-top:110px}
+.album-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:22px}
+.album-heading h2{font:800 clamp(42px,5vw,64px)/.9 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.03em;margin:12px 0 8px;text-transform:uppercase}
+.album-heading p{margin:0;color:#666;font-size:14px;line-height:1.7}
+.album-controls{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.album-controls button{width:43px;height:43px;border:1px solid #c9c6c0;background:transparent;color:#111;font-size:20px;cursor:pointer;transition:background .2s,color .2s,border .2s}
+.album-controls button:hover:not(:disabled){background:#090a0b;color:#fff;border-color:#090a0b}
+.album-controls button:disabled{opacity:.35;cursor:not-allowed}
+.album-count{font-size:11px;letter-spacing:.12em;color:#777;min-width:55px;text-align:center;font-variant-numeric:tabular-nums}
+.album-viewer{background:#090a0b;padding:10px}
+.album-image-wrap{position:relative;aspect-ratio:16/7;min-height:250px;background:#e5e3df;overflow:hidden}
+.album-image{width:100%;height:100%;object-fit:cover;display:block}
+.album-empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;color:#777;font-size:15px;line-height:1.8}
+.album-empty small{font-size:12px;margin-top:9px;color:#8a8781}
+/* Ocultar correctamente los estados vacíos cuando ya hay fotografías. */
+.album-empty[hidden],.album-image[hidden]{display:none!important}
+.album-caption{display:flex;justify-content:space-between;align-items:center;color:#bcbcbc;padding:13px 4px 2px;font-size:10px;letter-spacing:.16em}
+.album-index{color:var(--red);font-weight:800}
+.multimedia-channel{background:#090a0b;color:#fff;padding:76px 0;border-top:4px solid var(--red)}
+.multimedia-channel-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center}
+.multimedia-channel h2{font:800 clamp(42px,5vw,64px)/.9 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;margin:20px 0 15px}
+.multimedia-channel p{max-width:400px;color:#c7c7c7;font-size:14px;line-height:1.75;margin:0 0 22px}
+.multimedia-channel-video{aspect-ratio:16/9;background:#000;min-width:0}
+.multimedia-channel-video iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:800px){.multimedia-preview-grid{grid-template-columns:1fr}.multimedia-preview-card{min-height:155px}.multimedia-page-hero-inner{display:block}.multimedia-page-hero-inner>p{margin-top:24px}.multimedia-channel-inner{grid-template-columns:1fr;gap:28px}}
+@media(max-width:640px){.home-multimedia-preview{padding:62px 0 68px}.multimedia-preview-bottom{align-items:flex-start;flex-direction:column}.multimedia-page-hero{padding:62px 0 55px}.album-section{padding:38px 0 42px}.album-heading{align-items:flex-start;flex-direction:column}.album-controls{align-self:flex-end}.album-image-wrap{aspect-ratio:4/3;min-height:220px}.multimedia-channel{padding:58px 0}}
+
+
+/* Transición ligera al cambiar fotografías de los álbumes. */
+.album-image{transition:opacity .16s ease}
+.album-image.is-loading{opacity:.72}
+
+
+/* Vista previa del video: evita errores cuando YouTube bloquea la reproducción embebida. */
+.multimedia-video-preview{
+  position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;
+  background:#111;color:#fff;text-decoration:none;
+}
+.multimedia-video-preview img{
+  display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease,opacity .35s ease;
+}
+.multimedia-video-preview::after{
+  content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.58),rgba(0,0,0,.08));
+}
+.multimedia-video-preview:hover img{transform:scale(1.035);opacity:.88}
+.multimedia-video-play{
+  position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);
+  display:grid;place-items:center;width:76px;height:54px;border-radius:14px;
+  background:#f21d2b;color:#fff;font-size:27px;padding-left:4px;
+}
+.multimedia-video-caption{
+  position:absolute;z-index:1;left:22px;bottom:18px;color:#fff;font-size:11px;
+  font-weight:800;letter-spacing:.12em;
+}

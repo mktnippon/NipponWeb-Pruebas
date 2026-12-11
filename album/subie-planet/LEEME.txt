@@ -1,0 +1,9 @@
+ALBUM SUBIE PLANET
+
+Agregá aquí las fotografías en formato WEBP con numeración consecutiva:
+1.webp
+2.webp
+3.webp
+...
+
+No dejés saltos en la numeración. La página multimedia las detecta automáticamente y permite recorrerlas con las flechas.
